@@ -21,13 +21,13 @@
     "core-web-vitals"
   ],
   "license": "MIT",
-  "homepage": "https://github.com/tarasu2008Guidesly/testwhisper#readme",
+  "homepage": "https://github.com/thennarasu-qa/testwhisper#readme",
   "bugs": {
-    "url": "https://github.com/tarasu2008Guidesly/testwhisper/issues"
+    "url": "https://github.com/thennarasu-qa/testwhisper/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/tarasu2008Guidesly/testwhisper.git",
+    "url": "git+https://github.com/thennarasu-qa/testwhisper.git",
     "directory": "packages/testwhisper"
   },
   "type": "commonjs",

@@ -28,7 +28,7 @@ const RULES = [
   ['a key', /\b(gsk_|sk-|gh[pousr]_|github_pat_|npm_|AIza|AKIA)[A-Za-z0-9_-]{16,}/],
   ['an email address', /[\w.+-]+@(?!example\.(com|org))[\w-]+\.(com|org|net|io|in|co|dev|ai)\b/i],
   // Only the project's own repository may be linked
-  ['a GitHub profile or repository', /github\.com\/(?!tarasu2008Guidesly\/testwhisper(?![\w-]))[\w-]+/i],
+  ['a GitHub profile or repository', /github\.com\/(?!thennarasu-qa\/testwhisper(?![\w-]))[\w-]+/i],
   ['a personal folder', /([A-Z]:\\Users\\|\/Users\/|\/home\/)\w+/],
 ];
 
@@ -41,7 +41,7 @@ export function checkText(text, privateWords = []) {
     for (const [what, pattern] of RULES) if (pattern.test(line)) add(what);
     for (const [, host] of line.matchAll(/https?:\/\/([\w.-]+)/g)) if (!ALLOWED_HOSTS.includes(host)) add(`the website ${host}`);
     // The project's own repository link is allowed, even though it contains the owner's name
-    const rest = line.replace(/github\.com\/tarasu2008Guidesly\/testwhisper(?![\w-])/gi, '');
+    const rest = line.replace(/github\.com\/thennarasu-qa\/testwhisper(?![\w-])/gi, '');
     for (const word of privateWords) if (rest.toLowerCase().includes(word.toLowerCase())) add('a word from .release-private.txt');
   });
   return problems;
